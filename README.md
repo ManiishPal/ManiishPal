@@ -79,7 +79,8 @@ AI/ML, databases, and problem solving.
   <tr>
     <td><strong>Backend &amp; APIs</strong></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=nodejs,express,socketio&theme=light" alt="Node.js, Express.js, and Socket.IO" />
+      <img src="https://skillicons.dev/icons?i=nodejs,express&theme=light" alt="Node.js and Express.js" />
+      <img src="./assets/socketio.svg" width="48" height="48" alt="Socket.IO" />
       <img src="./assets/rest-api.svg" width="48" height="48" alt="REST API" />
       <img src="./assets/websocket.svg" width="48" height="48" alt="WebSockets" />
     </td>
