@@ -71,56 +71,56 @@ AI/ML, databases, and problem solving.
   <tr>
     <td><strong>Programming Languages</strong></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=java&theme=light" alt="Java" title="Java — object-oriented programming language" />
-      <img src="https://skillicons.dev/icons?i=js&theme=light" alt="JavaScript" title="JavaScript — programming language for web applications" />
-      <img src="https://skillicons.dev/icons?i=py&theme=light" alt="Python" title="Python — programming language used for development and data science" />
-      <img src="https://skillicons.dev/icons?i=html&theme=light" alt="HTML5" title="HTML5 — structures the content of web pages" />
+      <img src="https://skillicons.dev/icons?i=java&theme=light" alt="Java" title="Java — object-oriented programming language" />&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=js&theme=light" alt="JavaScript" title="JavaScript — programming language for web applications" />&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=py&theme=light" alt="Python" title="Python — programming language used for development and data science" />&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=html&theme=light" alt="HTML5" title="HTML5 — structures the content of web pages" />&nbsp;&nbsp;
       <img src="https://skillicons.dev/icons?i=css&theme=light" alt="CSS3" title="CSS3 — styles and lays out web pages" />
     </td>
   </tr>
   <tr>
     <td><strong>Frontend Development</strong></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=react&theme=light" alt="React.js" title="React.js — library for building user interfaces" />
-      <img src="https://skillicons.dev/icons?i=nextjs&theme=light" alt="Next.js" title="Next.js — React framework for full-stack web applications" />
-      <img src="https://skillicons.dev/icons?i=tailwind&theme=light" alt="Tailwind CSS" title="Tailwind CSS — utility-first CSS framework" />
+      <img src="https://skillicons.dev/icons?i=react&theme=light" alt="React.js" title="React.js — library for building user interfaces" />&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=nextjs&theme=light" alt="Next.js" title="Next.js — React framework for full-stack web applications" />&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=tailwind&theme=light" alt="Tailwind CSS" title="Tailwind CSS — utility-first CSS framework" />&nbsp;&nbsp;
       <img src="https://skillicons.dev/icons?i=bootstrap&theme=light" alt="Bootstrap" title="Bootstrap — CSS framework for responsive interfaces" />
     </td>
   </tr>
   <tr>
     <td><strong>Backend &amp; APIs</strong></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=nodejs&theme=light" alt="Node.js" title="Node.js — JavaScript runtime for server-side applications" />
-      <img src="https://skillicons.dev/icons?i=express&theme=light" alt="Express.js" title="Express.js — web framework for Node.js APIs and applications" />
-      <img src="./assets/socketio.svg" width="48" height="48" alt="Socket.IO" title="Socket.IO — real-time, bidirectional communication" />
-      <img src="./assets/rest-api.svg" width="48" height="48" alt="REST API" title="REST API — HTTP interface for communication between applications" />
+      <img src="https://skillicons.dev/icons?i=nodejs&theme=light" alt="Node.js" title="Node.js — JavaScript runtime for server-side applications" />&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=express&theme=light" alt="Express.js" title="Express.js — web framework for Node.js APIs and applications" />&nbsp;&nbsp;
+      <img src="./assets/socketio.svg" width="48" height="48" alt="Socket.IO" title="Socket.IO — real-time, bidirectional communication" />&nbsp;&nbsp;
+      <img src="./assets/rest-api.svg" width="48" height="48" alt="REST API" title="REST API — HTTP interface for communication between applications" />&nbsp;&nbsp;
       <img src="./assets/websocket.svg" width="48" height="48" alt="WebSockets" title="WebSockets — persistent, two-way communication over a connection" />
     </td>
   </tr>
   <tr>
     <td><strong>Database Technologies</strong></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=mongodb&theme=light" alt="MongoDB" title="MongoDB — document-oriented NoSQL database" />
+      <img src="https://skillicons.dev/icons?i=mongodb&theme=light" alt="MongoDB" title="MongoDB — document-oriented NoSQL database" />&nbsp;&nbsp;
       <img src="https://skillicons.dev/icons?i=mysql&theme=light" alt="MySQL" title="MySQL — relational database management system" />
     </td>
   </tr>
   <tr>
     <td><strong>AI / ML &amp; Data</strong></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=py&theme=light" alt="Python" title="Python — programming language for data and machine learning" />
-      <img src="https://skillicons.dev/icons?i=sklearn&theme=light" alt="Scikit-learn" title="Scikit-learn — machine-learning tools for Python" />
-      <img src="https://skillicons.dev/icons?i=tensorflow&theme=light" alt="TensorFlow" title="TensorFlow — framework for machine learning and deep learning" />
-      <img src="https://skillicons.dev/icons?i=pytorch&theme=light" alt="PyTorch" title="PyTorch — framework for deep learning" />
-      <img src="https://skillicons.dev/icons?i=pandas&theme=light" alt="Pandas" title="Pandas — Python library for data analysis" />
+      <img src="https://skillicons.dev/icons?i=py&theme=light" alt="Python" title="Python — programming language for data and machine learning" />&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=sklearn&theme=light" alt="Scikit-learn" title="Scikit-learn — machine-learning tools for Python" />&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=tensorflow&theme=light" alt="TensorFlow" title="TensorFlow — framework for machine learning and deep learning" />&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=pytorch&theme=light" alt="PyTorch" title="PyTorch — framework for deep learning" />&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=pandas&theme=light" alt="Pandas" title="Pandas — Python library for data analysis" />&nbsp;&nbsp;
       <img src="https://skillicons.dev/icons?i=numpy&theme=light" alt="NumPy" title="NumPy — Python library for numerical computing" />
     </td>
   </tr>
   <tr>
     <td><strong>Developer Tools</strong></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=git&theme=light" alt="Git" title="Git — version control system" />
-      <img src="https://skillicons.dev/icons?i=github&theme=light" alt="GitHub" title="GitHub — platform for hosting and collaborating on code" />
-      <img src="https://skillicons.dev/icons?i=vscode&theme=light" alt="Visual Studio Code" title="Visual Studio Code — code editor" />
+      <img src="https://skillicons.dev/icons?i=git&theme=light" alt="Git" title="Git — version control system" />&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=github&theme=light" alt="GitHub" title="GitHub — platform for hosting and collaborating on code" />&nbsp;&nbsp;
+      <img src="https://skillicons.dev/icons?i=vscode&theme=light" alt="Visual Studio Code" title="Visual Studio Code — code editor" />&nbsp;&nbsp;
       <img src="https://skillicons.dev/icons?i=postman&theme=light" alt="Postman" title="Postman — tool for building and testing APIs" />
     </td>
   </tr>
